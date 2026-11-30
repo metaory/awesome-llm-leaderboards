@@ -61,6 +61,7 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [EmproIT](https://emproit.com/tools/llm-cost-calculator/) - Compare AI API costs across OpenAI, Anthropic, Google, Mistral. Daily, monthly, annual projections. Free, no signup.
 - [AI Model API Directory | GetLLMs](https://getllms.org/ai-model-api-directory) - Compare AI model APIs by modality, provider, pricing, context window, output limits, reasoning support, tool calling, and open-weights status.
 - [LeadsCalc](https://www.leadscalc.com/calculators/ai/api-cost-estimator) - Calculate and compare API costs and benchmarks for OpenAI, Anthropic, Google Gemini, and DeepSeek for free. Estimate token usage, vision processing, and batch discounts instantly.
+- [LightCube AI API Cost Calculator](https://lightcubedata.com/tools/ai-api-cost-calculator/?utm_source=github&utm_medium=awesome_list&utm_campaign=leadgen1125) - Estimate monthly LLM API cost from your request volume and token counts across OpenAI, Claude and Gemini, with prompt caching and batch discounts. Free, runs in the browser.
 - [livebench.ai](https://livebench.ai/) - LiveBench 2.0 - a challenging, contamination-free long-horizon AI benchmark. Models do real work (decks, research reports, bug fixes, apps that run for hours) and we grade what they hand back.
 - [LLM Registry](https://llm-registry.com/) - Compare 1,500+ AI models side by side. Independent benchmark rankings for GPT, Claude, Gemini, DeepSeek, Llama and more - with provenance, pricing, and performance data.
 - [LLM Stats](https://llm-stats.com/leaderboards/best-ai-for-coding) - Compare the best AI for coding using live coding arena results, benchmark performance, and real generation examples for code generation, debugging, and software engineering.
@@ -73,7 +74,7 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [ModelBenchmark](https://modelbenchmark.io/) - Independent ranking of 202 AI models from 16 public benchmarks, plus prices, context windows, and release dates for 2,406 models.
 - [modelgrep](https://modelgrep.com/) - Find the best AI model for your use case: 300+ LLMs ranked by benchmarks, live speed, latency and price. Filter by cost, licence, context or capability - updated hourly.
 - [Models Rank](https://modelsrank.org/en/) - Minimal AI model leaderboard that answers three questions: which model is smartest, fastest and cheapest. Aggregates public third-party benchmarks (Artificial Analysis, Arena), updated weekly. Open source.
-- [OpenCode Data](https://opencode.ai/data/) - As of November 30, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 171T tokens, followed by Hy4 flash (70T) and hungerg (8.9T).
+- [OpenCode Data](https://opencode.ai/data/) - As of November 30, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 172T tokens, followed by Hy4 flash (70T) and hungerg (9T).
 - [OpenRouter](https://openrouter.ai/models) - Compare 600+ LLMs from OpenAI, Anthropic, Google, Meta and more - pricing, context length, and benchmarks side by side, all through one API.
 - [Just a moment...](https://pricepertoken.com/)
 - [RankLLMs](https://rankllms.com/) - Independent AI reviews and head-to-head comparisons for US developers: coding agents, models, API pricing, and sourced release news.

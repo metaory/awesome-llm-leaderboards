@@ -292,7 +292,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of November 30, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 171T tokens, followed by Hy4 flash (70T) and hungerg (8.9T).",
+    "description": "As of November 30, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 172T tokens, followed by Hy4 flash (70T) and hungerg (9T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true
@@ -592,6 +592,20 @@
     "description": "Compare AI model APIs by modality, provider, pricing, context window, output limits, reasoning support, tool calling, and open-weights status.",
     "icon": "https://getllms.org/favicon.ico",
     "screenshot": "/shots/getllms.jpg",
+    "enable": true
+  },
+  {
+    "id": "lightcube-ai-api-cost-calculator",
+    "url": "https://lightcubedata.com/tools/ai-api-cost-calculator/?utm_source=github&utm_medium=awesome_list&utm_campaign=leadgen1125",
+    "tags": [
+      "calculator",
+      "pricing",
+      "comparison"
+    ],
+    "name": "LightCube AI API Cost Calculator",
+    "description": "Estimate monthly LLM API cost from your request volume and token counts across OpenAI, Claude and Gemini, with prompt caching and batch discounts. Free, runs in the browser.",
+    "icon": "https://lightcubedata.com/favicon.ico",
+    "screenshot": "/shots/lightcube-ai-api-cost-calculator.jpg",
     "enable": true
   }
 ]

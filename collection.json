@@ -269,5 +269,12 @@
     "url": "https://lightcubedata.com/tools/ai-api-cost-calculator/?utm_source=github&utm_medium=awesome_list&utm_campaign=leadgen1125",
     "tags": ["calculator", "pricing", "comparison"],
     "description": "Estimate monthly LLM API cost from your request volume and token counts across OpenAI, Claude and Gemini, with prompt caching and batch discounts. Free, runs in the browser."
+  },
+  {
+    "id": "inferbase-models",
+    "name": "Inferbase model catalog",
+    "url": "https://inferbase.ai/models",
+    "tags": ["catalog", "comparison", "benchmarks"],
+    "description": "Catalog of open-weight and frontier models, filterable by creator, modality, context window, parameter count, license and serving status, with benchmark scores by suite and a side-by-side compare of up to four models."
   }
 ]

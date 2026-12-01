@@ -9,16 +9,19 @@ permissions:
 
 jobs:
   ids:
+    name: Unique ids
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - env:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Reject duplicate ids
+        env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ github.event.pull_request.number }}
         run: |
           dups=$(jq -r '[.[].id] | group_by(.) | map(select(length > 1)[0]) | join(", ")' collection.json)
           marker='<!-- duplicate-id -->'
-          id=$(gh api "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments" --jq "map(select(.body | startswith(\"$marker\"))) | .[0].id")
+          id=$(gh api "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments" --jq "map(select(.body | startswith(\"$marker\"))) | .[0].id // empty")
           [ -z "$dups" ] && [ -n "$id" ] && gh api -X DELETE "repos/${GITHUB_REPOSITORY}/issues/comments/$id"
           [ -z "$dups" ] && exit 0
           body="${marker}

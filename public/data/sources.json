@@ -87,7 +87,7 @@
       "benchmarks"
     ],
     "name": "BenchLM",
-    "description": "Compare 1037 AI models across 837 benchmarks, with 216 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
+    "description": "Compare 1039 AI models across 845 benchmarks, with 216 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
     "icon": "https://benchlm.ai/favicon.svg",
     "screenshot": "/shots/benchlm.jpg",
     "enable": true
@@ -292,7 +292,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of November 30, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 172T tokens, followed by Hy4 flash (70T) and hungerg (9T).",
+    "description": "As of December 1, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 164T tokens, followed by Hy4 flash (63T) and Step 5 (7.8T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true
@@ -606,6 +606,20 @@
     "description": "Estimate monthly LLM API cost from your request volume and token counts across OpenAI, Claude and Gemini, with prompt caching and batch discounts. Free, runs in the browser.",
     "icon": "https://lightcubedata.com/favicon.ico",
     "screenshot": "/shots/lightcube-ai-api-cost-calculator.jpg",
+    "enable": true
+  },
+  {
+    "id": "inferbase-models",
+    "url": "https://inferbase.ai/models",
+    "tags": [
+      "catalog",
+      "comparison",
+      "benchmarks"
+    ],
+    "name": "Inferbase model catalog",
+    "description": "Catalog of open-weight and frontier models, filterable by creator, modality, context window, parameter count, license and serving status, with benchmark scores by suite and a side-by-side compare of up to four models.",
+    "icon": "https://inferbase.ai/favicon.ico",
+    "screenshot": "/shots/inferbase-models.jpg",
     "enable": true
   }
 ]

@@ -54,12 +54,13 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [aivs.tv](https://aivs.tv/vs/) - Side-by-side AI model matchups built from posts on X where both models got the same prompt, with outputs shown as video and reported cost and time.
 - [Arena](https://arena.ai/leaderboard/code/webdev)
 - [Artificial Analysis](https://artificialanalysis.ai/) - Comparison and analysis of AI models and API hosting providers. Independent benchmarks across key performance metrics including quality, price, time per task & latency.
-- [BenchLM](https://benchlm.ai/) - Compare 1037 AI models across 837 benchmarks, with 216 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.
+- [BenchLM](https://benchlm.ai/) - Compare 1039 AI models across 845 benchmarks, with 216 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.
 - [CloudQuell](https://cloud.cloudquell.com/llm/?status=ga) - Compare API pricing for 71 LLMs from 8 providers (Anthropic, OpenAI, Google, xAI and more): input, output, cached and batch rates per 1M tokens.
 - [Comparity](https://comparity.ai/leaderboard.html)
 - [Compute Comparison](https://computecomparison.com/compare-two-llm-providers) - Compare any two LLM API providers side-by-side on input/output token pricing, latency, throughput, and context window. Covers OpenAI, Anthropic, Google, Groq, and 14+ more.
 - [EmproIT](https://emproit.com/tools/llm-cost-calculator/) - Compare AI API costs across OpenAI, Anthropic, Google, Mistral. Daily, monthly, annual projections. Free, no signup.
 - [AI Model API Directory | GetLLMs](https://getllms.org/ai-model-api-directory) - Compare AI model APIs by modality, provider, pricing, context window, output limits, reasoning support, tool calling, and open-weights status.
+- [Inferbase model catalog](https://inferbase.ai/models) - Catalog of open-weight and frontier models, filterable by creator, modality, context window, parameter count, license and serving status, with benchmark scores by suite and a side-by-side compare of up to four models.
 - [LeadsCalc](https://www.leadscalc.com/calculators/ai/api-cost-estimator) - Calculate and compare API costs and benchmarks for OpenAI, Anthropic, Google Gemini, and DeepSeek for free. Estimate token usage, vision processing, and batch discounts instantly.
 - [LightCube AI API Cost Calculator](https://lightcubedata.com/tools/ai-api-cost-calculator/?utm_source=github&utm_medium=awesome_list&utm_campaign=leadgen1125) - Estimate monthly LLM API cost from your request volume and token counts across OpenAI, Claude and Gemini, with prompt caching and batch discounts. Free, runs in the browser.
 - [livebench.ai](https://livebench.ai/) - LiveBench 2.0 - a challenging, contamination-free long-horizon AI benchmark. Models do real work (decks, research reports, bug fixes, apps that run for hours) and we grade what they hand back.
@@ -74,7 +75,7 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [ModelBenchmark](https://modelbenchmark.io/) - Independent ranking of 202 AI models from 16 public benchmarks, plus prices, context windows, and release dates for 2,406 models.
 - [modelgrep](https://modelgrep.com/) - Find the best AI model for your use case: 300+ LLMs ranked by benchmarks, live speed, latency and price. Filter by cost, licence, context or capability - updated hourly.
 - [Models Rank](https://modelsrank.org/en/) - Minimal AI model leaderboard that answers three questions: which model is smartest, fastest and cheapest. Aggregates public third-party benchmarks (Artificial Analysis, Arena), updated weekly. Open source.
-- [OpenCode Data](https://opencode.ai/data/) - As of November 30, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 172T tokens, followed by Hy4 flash (70T) and hungerg (9T).
+- [OpenCode Data](https://opencode.ai/data/) - As of December 1, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 164T tokens, followed by Hy4 flash (63T) and Step 5 (7.8T).
 - [OpenRouter](https://openrouter.ai/models) - Compare 600+ LLMs from OpenAI, Anthropic, Google, Meta and more - pricing, context length, and benchmarks side by side, all through one API.
 - [Just a moment...](https://pricepertoken.com/)
 - [RankLLMs](https://rankllms.com/) - Independent AI reviews and head-to-head comparisons for US developers: coding agents, models, API pricing, and sourced release news.

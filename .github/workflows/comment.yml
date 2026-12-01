@@ -12,8 +12,10 @@ jobs:
   thanks:
     runs-on: ubuntu-latest
     steps:
-      - env:
+      - name: thanks
+        env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
           PR: ${{ github.event.pull_request.number }}
           LINK: ${{ github.server_url }}/${{ github.repository }}/blob/${{ github.event.pull_request.base.ref }}/README.md#contribute-a-source
         run: |

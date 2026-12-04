@@ -51,11 +51,12 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [AIHOT Model Leaderboard](https://aihot.news/leaderboard) - Chinese-language model rankings compare published benchmark results across reasoning, coding and other tasks.
 - [airbench](https://airbench.ai/leaderboard) - AI agents as people actually run them, model plus harness (Claude Code, Codex, opencode, Hermes...), hosted or local, scored pass or fail on real tasks: vision, email, online shopping, math and code. Each run records quantization, GPU and harness.
 - [Global AI model rankings](https://aisubhub.top/en/rankings/) - Compare task performance, text preferences and coding agents separately. Each source measures a different kind of result.
+- [AIVerso AI API Price Index](https://aiverso.net/compare/ai-api-price-index) - API prices of 32 leading LLMs per 1M tokens, with blended price, context window and Artificial Analysis Index side by side. Updated monthly, free CSV.
 - [aivs.tv](https://aivs.tv/vs/) - Side-by-side AI model matchups built from posts on X where both models got the same prompt, with outputs shown as video and reported cost and time.
 - [Arena](https://arena.ai/leaderboard/code/webdev)
 - [Artificial Analysis](https://artificialanalysis.ai/) - Comparison and analysis of AI models and API hosting providers. Independent benchmarks across key performance metrics including quality, price, time per task & latency.
-- [BenchLM](https://benchlm.ai/) - Compare 1039 AI models across 845 benchmarks, with 216 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.
-- [CloudQuell](https://cloud.cloudquell.com/llm/?status=ga) - Compare API pricing for 71 LLMs from 8 providers (Anthropic, OpenAI, Google, xAI and more): input, output, cached and batch rates per 1M tokens.
+- [BenchLM](https://benchlm.ai/) - Compare 1056 AI models across 860 benchmarks, with 218 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.
+- [CloudQuell](https://cloud.cloudquell.com/llm/?status=ga) - Compare API pricing for 75 LLMs from 8 providers (Anthropic, OpenAI, Google, xAI and more): input, output, cached and batch rates per 1M tokens.
 - [Comparity](https://comparity.ai/leaderboard.html)
 - [Compute Comparison](https://computecomparison.com/compare-two-llm-providers) - Compare any two LLM API providers side-by-side on input/output token pricing, latency, throughput, and context window. Covers OpenAI, Anthropic, Google, Groq, and 14+ more.
 - [EmproIT](https://emproit.com/tools/llm-cost-calculator/) - Compare AI API costs across OpenAI, Anthropic, Google, Mistral. Daily, monthly, annual projections. Free, no signup.
@@ -65,7 +66,7 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [LightCube AI API Cost Calculator](https://lightcubedata.com/tools/ai-api-cost-calculator/?utm_source=github&utm_medium=awesome_list&utm_campaign=leadgen1125) - Estimate monthly LLM API cost from your request volume and token counts across OpenAI, Claude and Gemini, with prompt caching and batch discounts. Free, runs in the browser.
 - [livebench.ai](https://livebench.ai/) - LiveBench 2.0 - a challenging, contamination-free long-horizon AI benchmark. Models do real work (decks, research reports, bug fixes, apps that run for hours) and we grade what they hand back.
 - [LLM Registry](https://llm-registry.com/) - Compare 1,500+ AI models side by side. Independent benchmark rankings for GPT, Claude, Gemini, DeepSeek, Llama and more - with provenance, pricing, and performance data.
-- [LLM Stats](https://llm-stats.com/leaderboards/best-ai-for-coding) - Compare the best AI for coding using live coding arena results, benchmark performance, and real generation examples for code generation, debugging, and software engineering.
+- [LLM Stats](https://llm-stats.com/leaderboards/best-ai-for-coding) - Compare AI models by the coding benchmark index, with version-specific results, pricing, context and separate historical arena comparisons.
 - [llm.ing](https://llm.ing/) - LLM benchmarks, prices, and comparisons - aggregated from public sources with per-score provenance.
 - [LLMCompare](https://llmcompare.dev/browse) - Browse and compare pricing for all LLM models. Sort by price, context window, speed, and more.
 - [LLM Cost Hub](https://llmcosthub.com/pricing/) - Search, filter, and compare LLM API pricing across major providers in one place.
@@ -75,8 +76,8 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [ModelBenchmark](https://modelbenchmark.io/) - Independent ranking of 202 AI models from 16 public benchmarks, plus prices, context windows, and release dates for 2,406 models.
 - [modelgrep](https://modelgrep.com/) - Find the best AI model for your use case: 300+ LLMs ranked by benchmarks, live speed, latency and price. Filter by cost, licence, context or capability - updated hourly.
 - [Models Rank](https://modelsrank.org/en/) - Minimal AI model leaderboard that answers three questions: which model is smartest, fastest and cheapest. Aggregates public third-party benchmarks (Artificial Analysis, Arena), updated weekly. Open source.
-- [OpenCode Data](https://opencode.ai/data/) - As of December 1, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 164T tokens, followed by Hy4 flash (63T) and Step 5 (7.8T).
-- [OpenRouter](https://openrouter.ai/models) - Compare 600+ LLMs from OpenAI, Anthropic, Google, Meta and more - pricing, context length, and benchmarks side by side, all through one API.
+- [OpenCode Data](https://opencode.ai/data/) - As of December 4, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 195T tokens, followed by Hy4 flash (38T) and seaglass-alpha (5.4T).
+- [OpenRouter](https://openrouter.ai/models) - Compare 700+ LLMs from OpenAI, Anthropic, Google, Meta and more - pricing, context length, and benchmarks side by side, all through one API.
 - [Just a moment...](https://pricepertoken.com/)
 - [RankLLMs](https://rankllms.com/) - Independent AI reviews and head-to-head comparisons for US developers: coding agents, models, API pricing, and sourced release news.
 - [Spicy Lab](https://spicyapi.app) - Independent comparison and benchmark site ranking NSFW AI image, video, and chat models with side-by-side test runs and published methodology (not a generator).

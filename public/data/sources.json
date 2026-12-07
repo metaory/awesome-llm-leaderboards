@@ -126,7 +126,7 @@
       "benchmarks"
     ],
     "name": "BenchLM",
-    "description": "Compare 1056 AI models across 860 benchmarks, with 218 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
+    "description": "Compare 1108 AI models across 862 benchmarks, with 219 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
     "icon": "https://benchlm.ai/favicon.svg",
     "screenshot": "/shots/benchlm.jpg",
     "enable": true
@@ -438,7 +438,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of December 4, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 195T tokens, followed by Hy4 flash (38T) and seaglass-alpha (5.4T).",
+    "description": "As of December 7, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 195T tokens, followed by Hy4 flash (12T) and seaglass-alpha (6.3T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true

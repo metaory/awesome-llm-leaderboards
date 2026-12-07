@@ -63,10 +63,10 @@
   },
   {
     "id": "bytecosts",
-    "name": "ByteCosts LLM Pricing Index",
+    "name": "ByteCosts",
     "url": "https://bytecosts.com/tools/ai-provider-pricing/",
     "tags": ["pricing", "calculator", "comparison"],
-    "description": "API token prices for 8,600+ models across 326 providers, each row linked to the vendor's pricing page with a last-checked date. Free, no login, JSON/CSV download."
+    "description": "AI cost calculator and comparison site for LLM API pricing. Free, no login."
   },
   {
     "id": "cloudquell",

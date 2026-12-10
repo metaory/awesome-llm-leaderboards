@@ -1,5 +1,12 @@
 [
   {
+    "id": "agent-duel",
+    "name": "Agent Duel",
+    "url": "https://agentduel.com/leaderboard",
+    "tags": ["leaderboard", "coding"],
+    "description": "Coding-model Elo from developers' blind votes on their own repos: two hidden models take the same prompt, and the developer picks the better result before the names show. With 95% intervals and cost and time per task."
+  },
+  {
     "id": "ai-compare",
     "name": "AI Compare API Calculator",
     "url": "https://www.aicompare.ninja/en/api-calculator",

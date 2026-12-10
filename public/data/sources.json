@@ -1,5 +1,18 @@
 [
   {
+    "id": "agent-duel",
+    "url": "https://agentduel.com/leaderboard",
+    "tags": [
+      "leaderboard",
+      "coding"
+    ],
+    "name": "Agent Duel",
+    "description": "Coding-model Elo from developers' blind votes on their own repos: two hidden models take the same prompt, and the developer picks the better result before the names show. With 95% intervals and cost and time per task.",
+    "icon": "https://agentduel.com/leaderboard/agent-duel-icon.png",
+    "screenshot": "/shots/agent-duel.jpg",
+    "enable": true
+  },
+  {
     "id": "ai-compare",
     "url": "https://www.aicompare.ninja/en/api-calculator",
     "tags": [
@@ -126,7 +139,7 @@
       "benchmarks"
     ],
     "name": "BenchLM",
-    "description": "Compare 1108 AI models across 862 benchmarks, with 219 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
+    "description": "Compare 1147 AI models across 860 benchmarks, with 220 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
     "icon": "https://benchlm.ai/favicon.svg",
     "screenshot": "/shots/benchlm.jpg",
     "enable": true
@@ -326,9 +339,8 @@
       "pricing",
       "leaderboard"
     ],
-    "name": "LLM Economics",
-    "description": "Compare verified OpenAI, Claude, Gemini, and DeepSeek API prices by standard workload, input tokens, cached input, and output tokens.",
-    "icon": "https://llmeconomics.app/favicon.ico",
+    "name": "404: NOT_FOUND",
+    "description": "",
     "screenshot": "/shots/llmeconomics.jpg",
     "enable": true
   },
@@ -438,7 +450,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of December 7, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 195T tokens, followed by Hy4 flash (12T) and seaglass-alpha (6.3T).",
+    "description": "As of December 10, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 194T tokens, followed by SubQ Savant 1.4 (17T) and Hy4 flash (9.9T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true
@@ -480,7 +492,7 @@
       "pricing"
     ],
     "name": "RankLLMs",
-    "description": "Independent AI reviews and head-to-head comparisons for US developers: coding agents, models, API pricing, and sourced release news.",
+    "description": "Independent blog covering AI models and large language models: head-to-head comparisons, stealth model opinions, reviews, and release news.",
     "icon": "https://rankllms.com/favicon.svg?v=6",
     "screenshot": "/shots/rankllms.jpg",
     "enable": true

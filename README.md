@@ -45,6 +45,7 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 
 ## Sources
 
+- [Agent Duel](https://agentduel.com/leaderboard) - Coding-model Elo from developers' blind votes on their own repos: two hidden models take the same prompt, and the developer picks the better result before the names show. With 95% intervals and cost and time per task.
 - [GeekInData AI](https://ai.geekindata.com/ai-api-pricing) - API token prices plus consumer plan prices and usage limits for ChatGPT, Claude, Gemini and Grok side by side. Every figure links to the vendor's own page with the date it was last checked; the data is CC BY 4.0.
 - [AI Compare API Calculator](https://www.aicompare.ninja/en/api-calculator) - Estimate monthly LLM API costs from token usage and compare models using published OpenRouter prices. Free, no signup.
 - [AI Data Hub](https://www.aidatahub.io/data/llm-pricing) - Compare LLM API input and output token prices, context windows, and capabilities across major AI models in 2026.
@@ -55,7 +56,7 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [aivs.tv](https://aivs.tv/vs/) - Side-by-side AI model matchups built from posts on X where both models got the same prompt, with outputs shown as video and reported cost and time.
 - [Arena](https://arena.ai/leaderboard/code/webdev)
 - [Artificial Analysis](https://artificialanalysis.ai/) - Comparison and analysis of AI models and API hosting providers. Independent benchmarks across key performance metrics including quality, price, time per task & latency.
-- [BenchLM](https://benchlm.ai/) - Compare 1108 AI models across 862 benchmarks, with 219 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.
+- [BenchLM](https://benchlm.ai/) - Compare 1147 AI models across 860 benchmarks, with 220 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.
 - [CloudQuell](https://cloud.cloudquell.com/llm/?status=ga) - Compare API pricing for 75 LLMs from 8 providers (Anthropic, OpenAI, Google, xAI and more): input, output, cached and batch rates per 1M tokens.
 - [Comparity](https://comparity.ai/leaderboard.html)
 - [Compute Comparison](https://computecomparison.com/compare-two-llm-providers) - Compare any two LLM API providers side-by-side on input/output token pricing, latency, throughput, and context window. Covers OpenAI, Anthropic, Google, Groq, and 14+ more.
@@ -70,16 +71,16 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [llm.ing](https://llm.ing/) - LLM benchmarks, prices, and comparisons - aggregated from public sources with per-score provenance.
 - [LLMCompare](https://llmcompare.dev/browse) - Browse and compare pricing for all LLM models. Sort by price, context window, speed, and more.
 - [LLM Cost Hub](https://llmcosthub.com/pricing/) - Search, filter, and compare LLM API pricing across major providers in one place.
-- [LLM Economics](https://llmeconomics.app/leaderboard) - Compare verified OpenAI, Claude, Gemini, and DeepSeek API prices by standard workload, input tokens, cached input, and output tokens.
+- [404: NOT_FOUND](https://llmeconomics.app/leaderboard)
 - [LLMversus](https://llmversus.com/llm/pricing)
 - [LLM Versus API Cost Calculator](https://llmversus.vercel.app/tools/api-cost-calculator/)
 - [ModelBenchmark](https://modelbenchmark.io/) - Independent ranking of 202 AI models from 16 public benchmarks, plus prices, context windows, and release dates for 2,406 models.
 - [modelgrep](https://modelgrep.com/) - Find the best AI model for your use case: 300+ LLMs ranked by benchmarks, live speed, latency and price. Filter by cost, licence, context or capability - updated hourly.
 - [Models Rank](https://modelsrank.org/en/) - Minimal AI model leaderboard that answers three questions: which model is smartest, fastest and cheapest. Aggregates public third-party benchmarks (Artificial Analysis, Arena), updated weekly. Open source.
-- [OpenCode Data](https://opencode.ai/data/) - As of December 7, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 195T tokens, followed by Hy4 flash (12T) and seaglass-alpha (6.3T).
+- [OpenCode Data](https://opencode.ai/data/) - As of December 10, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 194T tokens, followed by SubQ Savant 1.4 (17T) and Hy4 flash (9.9T).
 - [OpenRouter](https://openrouter.ai/models) - Compare 700+ LLMs from OpenAI, Anthropic, Google, Meta and more - pricing, context length, and benchmarks side by side, all through one API.
 - [Just a moment...](https://pricepertoken.com/)
-- [RankLLMs](https://rankllms.com/) - Independent AI reviews and head-to-head comparisons for US developers: coding agents, models, API pricing, and sourced release news.
+- [RankLLMs](https://rankllms.com/) - Independent blog covering AI models and large language models: head-to-head comparisons, stealth model opinions, reviews, and release news.
 - [Spicy Lab](https://spicyapi.app) - Independent comparison and benchmark site ranking NSFW AI image, video, and chat models with side-by-side test runs and published methodology (not a generator).
 - [European LLM Price Index](https://standardcompute.com/european-llm-price-index) - Input and output prices per million tokens for 20 frontier and open models on each provider that lists them, with European endpoints marked and the cheapest European option where one exists. Dated snapshot with a JSON download.
 - [The Aggregate](https://theaggregate.ai/models) - Every tracked model on one rating scale fitted across thousands of public benchmarks, with uncertainty and benchmark coverage shown for each.

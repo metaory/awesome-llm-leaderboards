@@ -72,9 +72,8 @@
       "leaderboard",
       "comparison"
     ],
-    "name": "Global AI model rankings",
-    "description": "Compare task performance, text preferences and coding agents separately. Each source measures a different kind of result.",
-    "icon": "https://aisubhub.top/favicon.svg",
+    "name": "aisubhub.top",
+    "description": "",
     "screenshot": "/shots/aisubhub.jpg",
     "enable": true
   },
@@ -139,7 +138,7 @@
       "benchmarks"
     ],
     "name": "BenchLM",
-    "description": "Compare 1147 AI models across 860 benchmarks, with 220 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
+    "description": "Compare 1199 AI models across 879 benchmarks, with 223 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
     "icon": "https://benchlm.ai/favicon.svg",
     "screenshot": "/shots/benchlm.jpg",
     "enable": true
@@ -152,7 +151,7 @@
       "comparison"
     ],
     "name": "CloudQuell",
-    "description": "Compare API pricing for 75 LLMs from 8 providers (Anthropic, OpenAI, Google, xAI and more): input, output, cached and batch rates per 1M tokens.",
+    "description": "Compare API pricing for 79 LLMs from 8 providers (Anthropic, OpenAI, Google, xAI and more): input, output, cached and batch rates per 1M tokens.",
     "icon": "https://cloud.cloudquell.com/favicon.svg",
     "screenshot": "/shots/cloudquell.jpg",
     "enable": true
@@ -368,8 +367,8 @@
       "comparison"
     ],
     "name": "LLM Registry",
-    "description": "Compare 1,500+ AI models side by side. Independent benchmark rankings for GPT, Claude, Gemini, DeepSeek, Llama and more - with provenance, pricing, and performance data.",
-    "icon": "https://llm-registry.com/icon.png?icon.5b192b1b.png",
+    "description": "Compare input and output prices, estimate your monthly token bill and explore LLM benchmarks.",
+    "icon": "https://llm-registry.com/registry.svg",
     "screenshot": "/shots/llmregistry.jpg",
     "enable": true
   },
@@ -450,7 +449,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of December 10, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 194T tokens, followed by SubQ Savant 1.4 (17T) and Hy4 flash (9.9T).",
+    "description": "As of December 14, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 204T tokens, followed by Muse Ember 1.1 (36T) and SubQ Savant 1.4 (31T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true

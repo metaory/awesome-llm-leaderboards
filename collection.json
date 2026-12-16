@@ -177,6 +177,13 @@
     "tags": ["pricing", "benchmarks", "comparison"]
   },
   {
+    "id": "meetnewai-pricing",
+    "name": "MeetNewAI LLM API Pricing",
+    "url": "https://meetnewai.com/models/pricing",
+    "tags": ["pricing", "comparison", "catalog"],
+    "description": "Official API list prices per 1M tokens for 44 models across 12 providers, with cheapest-by-developer highlights and an open CC BY 4.0 + MIT-attributed pricing and free-API-credits dataset at github.com/meetnewai/data."
+  },
+  {
     "id": "modelbenchmark",
     "name": "ModelBenchmark",
     "url": "https://modelbenchmark.io/",

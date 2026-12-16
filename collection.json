@@ -42,8 +42,8 @@
     "id": "aiverso",
     "name": "AIVerso AI API Price Index",
     "url": "https://aiverso.net/compare/ai-api-price-index",
-    "tags": ["pricing", "comparison"],
-    "description": "API prices of 32 leading LLMs per 1M tokens, with blended price, context window and Artificial Analysis Index side by side. Updated monthly, free CSV."
+    "tags": ["pricing", "calculator", "comparison"],
+    "description": "API prices of 30+ leading LLMs per 1M tokens in one sortable table, with blended price, context window and Artificial Analysis Index. A cost calculator ranks the models by monthly cost for your token counts; dated price changes, free CSV, no signup."
   },
   {
     "id": "aivs",

@@ -3,184 +3,306 @@
     "id": "agent-duel",
     "name": "Agent Duel",
     "url": "https://agentduel.com/leaderboard",
-    "tags": ["leaderboard", "coding"],
+    "tags": [
+      "leaderboard",
+      "coding"
+    ],
     "description": "Coding-model Elo from developers' blind votes on their own repos: two hidden models take the same prompt, and the developer picks the better result before the names show. With 95% intervals and cost and time per task."
   },
   {
     "id": "ai-compare",
     "name": "AI Compare API Calculator",
     "url": "https://www.aicompare.ninja/en/api-calculator",
-    "tags": ["calculator", "pricing", "comparison"],
+    "tags": [
+      "calculator",
+      "pricing",
+      "comparison"
+    ],
     "description": "Estimate monthly LLM API costs from token usage and compare models using published OpenRouter prices. Free, no signup."
   },
   {
     "id": "aidatahub",
     "name": "AI Data Hub",
     "url": "https://www.aidatahub.io/data/llm-pricing",
-    "tags": ["pricing", "comparison"]
+    "tags": [
+      "pricing",
+      "comparison"
+    ]
   },
   {
     "id": "aihot",
     "name": "AIHOT Model Leaderboard",
     "url": "https://aihot.news/leaderboard",
-    "tags": ["leaderboard", "benchmarks", "comparison"],
+    "tags": [
+      "leaderboard",
+      "benchmarks",
+      "comparison"
+    ],
     "description": "Chinese-language model rankings compare published benchmark results across reasoning, coding and other tasks."
   },
   {
     "id": "airbench",
     "name": "airbench",
     "url": "https://airbench.ai/leaderboard",
-    "tags": ["leaderboard", "benchmarks", "comparison"],
+    "tags": [
+      "leaderboard",
+      "benchmarks",
+      "comparison"
+    ],
     "description": "AI agents as people actually run them, model plus harness (Claude Code, Codex, opencode, Hermes...), hosted or local, scored pass or fail on real tasks: vision, email, online shopping, math and code. Each run records quantization, GPU and harness."
   },
   {
     "id": "aisubhub",
     "url": "https://aisubhub.top/en/rankings/",
-    "tags": ["leaderboard", "comparison"]
+    "tags": [
+      "leaderboard",
+      "comparison"
+    ]
   },
   {
     "id": "aiverso",
     "name": "AIVerso AI API Price Index",
     "url": "https://aiverso.net/compare/ai-api-price-index",
-    "tags": ["pricing", "calculator", "comparison"],
+    "tags": [
+      "pricing",
+      "calculator",
+      "comparison"
+    ],
     "description": "API prices of 30+ leading LLMs per 1M tokens in one sortable table, with blended price, context window and Artificial Analysis Index. A cost calculator ranks the models by monthly cost for your token counts; dated price changes, free CSV, no signup."
   },
   {
     "id": "aivs",
     "url": "https://aivs.tv/vs/",
-    "tags": ["comparison", "coding"],
+    "tags": [
+      "comparison",
+      "coding"
+    ],
     "description": "Side-by-side AI model matchups built from posts on X where both models got the same prompt, with outputs shown as video and reported cost and time."
   },
   {
     "id": "arena",
     "name": "Arena",
     "url": "https://arena.ai/leaderboard/code/webdev",
-    "tags": ["leaderboard", "coding", "benchmarks"],
+    "tags": [
+      "leaderboard",
+      "coding",
+      "benchmarks"
+    ],
     "wait": 8000
   },
   {
     "id": "artificialanalysis",
     "url": "https://artificialanalysis.ai/",
-    "tags": ["benchmarks", "leaderboard", "coding", "comparison"]
+    "tags": [
+      "benchmarks",
+      "leaderboard",
+      "coding",
+      "comparison"
+    ]
   },
   {
     "id": "benchlm",
     "url": "https://benchlm.ai/",
-    "tags": ["leaderboard", "benchmarks"]
+    "tags": [
+      "leaderboard",
+      "benchmarks"
+    ]
   },
   {
     "id": "cloudquell",
     "url": "https://cloud.cloudquell.com/llm/?status=ga",
-    "tags": ["pricing", "comparison"]
+    "tags": [
+      "pricing",
+      "comparison"
+    ]
   },
   {
     "id": "comparity",
     "name": "Comparity",
     "url": "https://comparity.ai/leaderboard.html",
-    "tags": ["leaderboard", "comparison"],
+    "tags": [
+      "leaderboard",
+      "comparison"
+    ],
     "icon": "https://comparity.ai/images/favicon-monogram.png"
   },
   {
     "id": "compute-comparison",
     "url": "https://computecomparison.com/compare-two-llm-providers",
-    "tags": ["comparison", "pricing"]
+    "tags": [
+      "comparison",
+      "pricing"
+    ]
   },
   {
     "id": "emproit",
     "url": "https://emproit.com/tools/llm-cost-calculator/",
-    "tags": ["pricing", "calculator", "comparison"]
+    "tags": [
+      "pricing",
+      "calculator",
+      "comparison"
+    ]
   },
   {
     "id": "european-llm-price-index",
     "name": "European LLM Price Index",
     "url": "https://standardcompute.com/european-llm-price-index",
-    "tags": ["pricing", "comparison"],
+    "tags": [
+      "pricing",
+      "comparison"
+    ],
     "description": "Input and output prices per million tokens for 20 frontier and open models on each provider that lists them, with European endpoints marked and the cheapest European option where one exists. Dated snapshot with a JSON download."
   },
   {
     "id": "geekindata-ai",
     "name": "GeekInData AI",
     "url": "https://ai.geekindata.com/ai-api-pricing",
-    "tags": ["pricing", "comparison"],
+    "tags": [
+      "pricing",
+      "comparison"
+    ],
     "description": "API token prices plus consumer plan prices and usage limits for ChatGPT, Claude, Gemini and Grok side by side. Every figure links to the vendor's own page with the date it was last checked; the data is CC BY 4.0."
   },
   {
     "id": "getllms",
     "url": "https://getllms.org/ai-model-api-directory",
-    "tags": ["catalog", "pricing", "comparison"]
+    "tags": [
+      "catalog",
+      "pricing",
+      "comparison"
+    ]
   },
   {
     "id": "inferbase-models",
     "name": "Inferbase model catalog",
     "url": "https://inferbase.ai/models",
-    "tags": ["catalog", "comparison", "benchmarks"],
+    "tags": [
+      "catalog",
+      "comparison",
+      "benchmarks"
+    ],
     "description": "Catalog of open-weight and frontier models, filterable by creator, modality, context window, parameter count, license and serving status, with benchmark scores by suite and a side-by-side compare of up to four models."
   },
   {
     "id": "leadscalc",
     "url": "https://www.leadscalc.com/calculators/ai/api-cost-estimator",
-    "tags": ["pricing", "calculator", "benchmarks"]
+    "tags": [
+      "pricing",
+      "calculator",
+      "benchmarks"
+    ]
   },
   {
     "id": "lightcube-ai-api-cost-calculator",
     "name": "LightCube AI API Cost Calculator",
     "url": "https://lightcubedata.com/tools/ai-api-cost-calculator/?utm_source=github&utm_medium=awesome_list&utm_campaign=leadgen1125",
-    "tags": ["calculator", "pricing", "comparison"],
+    "tags": [
+      "calculator",
+      "pricing",
+      "comparison"
+    ],
     "description": "Estimate monthly LLM API cost from your request volume and token counts across OpenAI, Claude and Gemini, with prompt caching and batch discounts. Free, runs in the browser."
   },
   {
     "id": "livebench",
     "url": "https://livebench.ai/",
-    "tags": ["benchmarks", "leaderboard", "coding"]
+    "tags": [
+      "benchmarks",
+      "leaderboard",
+      "coding"
+    ]
   },
   {
     "id": "llm-versus-calc",
     "name": "LLM Versus API Cost Calculator",
     "url": "https://llmversus.vercel.app/tools/api-cost-calculator/",
-    "tags": ["calculator", "pricing", "comparison"]
+    "tags": [
+      "calculator",
+      "pricing",
+      "comparison"
+    ]
   },
   {
     "id": "llmcompare",
     "url": "https://llmcompare.dev/browse",
-    "tags": ["comparison", "catalog"]
+    "tags": [
+      "comparison",
+      "catalog"
+    ]
   },
   {
     "id": "llmcosthub",
     "url": "https://llmcosthub.com/pricing/",
-    "tags": ["pricing", "comparison"]
+    "tags": [
+      "pricing",
+      "comparison"
+    ]
   },
   {
     "id": "llmeconomics",
     "url": "https://llmeconomics.app/leaderboard",
-    "tags": ["pricing", "leaderboard"]
+    "tags": [
+      "pricing",
+      "leaderboard"
+    ]
   },
   {
     "id": "llming",
     "url": "https://llm.ing/",
-    "tags": ["pricing", "benchmarks", "leaderboard", "comparison"]
+    "tags": [
+      "pricing",
+      "benchmarks",
+      "leaderboard",
+      "comparison"
+    ]
   },
   {
     "id": "llmregistry",
     "url": "https://llm-registry.com/",
-    "tags": ["leaderboard", "benchmarks", "comparison"]
+    "tags": [
+      "leaderboard",
+      "benchmarks",
+      "comparison"
+    ]
   },
   {
     "id": "llmstats",
     "url": "https://llm-stats.com/leaderboards/best-ai-for-coding",
-    "tags": ["leaderboard", "coding"],
+    "tags": [
+      "leaderboard",
+      "coding"
+    ],
     "wait": 5000
   },
   {
     "id": "llmversus",
     "name": "LLMversus",
     "url": "https://llmversus.com/llm/pricing",
-    "tags": ["pricing", "benchmarks", "comparison"]
+    "tags": [
+      "pricing",
+      "benchmarks",
+      "comparison"
+    ]
+  },
+  {
+    "id": "maxgrowth-ai-visibility-test",
+    "name": "MaxGrowth AI Visibility Test",
+    "url": "https://maxgrowth.ai/en/research/ai-visibility-test.html",
+    "tags": [
+      "benchmarks",
+      "comparison"
+    ],
+    "description": "Compare how six AI engines (ChatGPT, Gemini, Perplexity, Doubao, Qwen, DeepSeek) mention and cite brands side by side. Free, no signup (2 runs/network/day plus site-wide daily cap)."
   },
   {
     "id": "meetnewai-pricing",
     "name": "MeetNewAI LLM API Pricing",
     "url": "https://meetnewai.com/models/pricing",
-    "tags": ["pricing", "comparison", "catalog"],
+    "tags": [
+      "pricing",
+      "comparison",
+      "catalog"
+    ],
     "description": "Official API list prices per 1M tokens for 44 models across 12 providers, with cheapest-by-developer highlights and an open CC BY 4.0 + MIT-attributed pricing and free-API-credits dataset at github.com/meetnewai/data."
   },
   {
@@ -188,113 +310,181 @@
     "name": "ModelBenchmark",
     "url": "https://modelbenchmark.io/",
     "description": "Independent ranking of 202 AI models from 16 public benchmarks, plus prices, context windows, and release dates for 2,406 models.",
-    "tags": ["leaderboard", "benchmarks", "comparison", "pricing"],
+    "tags": [
+      "leaderboard",
+      "benchmarks",
+      "comparison",
+      "pricing"
+    ],
     "icon": "https://modelbenchmark.io/favicon.svg"
   },
   {
     "id": "modelgrep",
     "url": "https://modelgrep.com/",
-    "tags": ["comparison", "pricing", "benchmarks"]
+    "tags": [
+      "comparison",
+      "pricing",
+      "benchmarks"
+    ]
   },
   {
     "id": "modelsrank",
     "name": "Models Rank",
     "url": "https://modelsrank.org/en/",
-    "tags": ["leaderboard", "comparison"],
+    "tags": [
+      "leaderboard",
+      "comparison"
+    ],
     "description": "Minimal AI model leaderboard that answers three questions: which model is smartest, fastest and cheapest. Aggregates public third-party benchmarks (Artificial Analysis, Arena), updated weekly. Open source."
   },
   {
     "id": "opencode",
     "name": "OpenCode Data",
     "url": "https://opencode.ai/data/",
-    "tags": ["coding", "benchmarks", "leaderboard"],
+    "tags": [
+      "coding",
+      "benchmarks",
+      "leaderboard"
+    ],
     "icon": "https://opencode.ai/favicon-v3.ico"
   },
   {
     "id": "openrouter",
     "url": "https://openrouter.ai/models",
-    "tags": ["pricing", "comparison", "catalog"]
+    "tags": [
+      "pricing",
+      "comparison",
+      "catalog"
+    ]
   },
   {
     "id": "pricepertoken",
     "url": "https://pricepertoken.com/",
-    "tags": ["pricing", "leaderboard", "coding"]
+    "tags": [
+      "pricing",
+      "leaderboard",
+      "coding"
+    ]
   },
   {
     "id": "rankllms",
     "url": "https://rankllms.com/",
-    "tags": ["leaderboard", "benchmarks", "coding", "pricing"]
+    "tags": [
+      "leaderboard",
+      "benchmarks",
+      "coding",
+      "pricing"
+    ]
   },
   {
     "id": "spicy-lab",
     "name": "Spicy Lab",
     "url": "https://spicyapi.app",
-    "tags": ["leaderboard", "comparison", "benchmarks"],
+    "tags": [
+      "leaderboard",
+      "comparison",
+      "benchmarks"
+    ],
     "description": "Independent comparison and benchmark site ranking NSFW AI image, video, and chat models with side-by-side test runs and published methodology (not a generator)."
   },
   {
     "id": "theaggregate",
     "name": "The Aggregate",
     "url": "https://theaggregate.ai/models",
-    "tags": ["leaderboard", "benchmarks", "comparison"],
+    "tags": [
+      "leaderboard",
+      "benchmarks",
+      "comparison"
+    ],
     "wait": 5000
   },
   {
     "id": "tokencost",
     "url": "https://tokencost.app/pricing",
-    "tags": ["pricing", "comparison"]
+    "tags": [
+      "pricing",
+      "comparison"
+    ]
   },
   {
     "id": "topaihubs",
     "name": "Top AI Hubs",
     "url": "https://topaihubs.com/llm-leaderboard",
-    "tags": ["leaderboard", "comparison"]
+    "tags": [
+      "leaderboard",
+      "comparison"
+    ]
   },
   {
     "id": "trusthawk",
     "name": "TrustHawk",
     "url": "https://trusthawk.ai/compare",
-    "tags": ["comparison", "leaderboard"],
+    "tags": [
+      "comparison",
+      "leaderboard"
+    ],
     "description": "Compare the companies behind ChatGPT, Claude, Gemini, Grok and other models on safety, transparency, privacy and security. Covers 150+ AI companies, each score linked to its public source."
   },
   {
     "id": "vakati",
     "name": "Vakati",
     "url": "https://www.vakati-tech.ai/compare",
-    "tags": ["comparison", "pricing", "benchmarks", "calculator"]
+    "tags": [
+      "comparison",
+      "pricing",
+      "benchmarks",
+      "calculator"
+    ]
   },
   {
     "id": "vellum",
     "name": "Vellum",
     "url": "https://www.vellum.ai/best-llm-for-coding",
     "description": "Guidance and evaluations for choosing coding models.",
-    "tags": ["coding", "benchmarks"],
+    "tags": [
+      "coding",
+      "benchmarks"
+    ],
     "icon": "https://www.vellum.ai/favicon.svg"
   },
   {
     "id": "vercel",
     "name": "Vercel AI Gateway",
     "url": "https://vercel.com/ai-gateway/models",
-    "tags": ["catalog", "pricing"]
+    "tags": [
+      "catalog",
+      "pricing"
+    ]
   },
   {
     "id": "vsmodels",
     "name": "VSModels",
     "url": "https://vsmodels.app/#comparisons",
-    "tags": ["comparison", "calculator", "pricing", "coding"],
+    "tags": [
+      "comparison",
+      "calculator",
+      "pricing",
+      "coding"
+    ],
     "description": "Source-linked editorial model comparisons with browser cost calculators. Published benchmark conditions and third-party examples are distinguished from illustrative previews."
   },
   {
     "id": "whatllm",
     "name": "WhatLLM",
     "url": "https://whatllm.org/explore",
-    "tags": ["leaderboard", "comparison"],
+    "tags": [
+      "leaderboard",
+      "comparison"
+    ],
     "wait": 5000
   },
   {
     "id": "word-spies-arena",
     "url": "https://wordspies.com/arena",
-    "tags": ["leaderboard", "benchmarks"],
+    "tags": [
+      "leaderboard",
+      "benchmarks"
+    ],
     "name": "Word Spies AI Arena",
     "description": "LLMs play a team word-association game against each other; every clue graded and every guess judged. Ratings per model, replays, and the 376-game dataset on Hugging Face."
   }

@@ -157,6 +157,11 @@
     "tags": ["pricing", "comparison"]
   },
   {
+    "id": "llmcost-tech",
+    "url": "https://llmcost.tech/",
+    "tags": ["pricing", "calculator", "comparison"]
+  },
+  {
     "id": "llmeconomics",
     "url": "https://llmeconomics.app/leaderboard",
     "tags": ["pricing", "leaderboard"]

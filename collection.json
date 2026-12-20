@@ -27,6 +27,13 @@
     "description": "Chinese-language model rankings compare published benchmark results across reasoning, coding and other tasks."
   },
   {
+    "id": "aimodelcomparison",
+    "name": "AI Model Comparison",
+    "url": "https://aimodelcomparison.net/benchmarks",
+    "tags": ["benchmarks", "pricing", "calculator", "comparison"],
+    "description": "Independent LLM benchmark guide and verified API pricing comparison covering MMLU-Pro, GPQA, SWE-bench, and LMArena alongside a monthly workload, prompt-cache, and 50% batch cost simulator with JSON/CSV exports."
+  },
+  {
     "id": "airbench",
     "name": "airbench",
     "url": "https://airbench.ai/leaderboard",

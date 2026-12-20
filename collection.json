@@ -228,6 +228,13 @@
     "tags": ["pricing", "comparison", "catalog"]
   },
   {
+    "id": "pelican-benchmark",
+    "name": "Pelican Benchmark",
+    "url": "https://pelicanbenchmark.com/comparisons",
+    "tags": ["comparison"],
+    "description": "Community gallery comparing how different language models draw a pelican riding a bicycle, with static SVG and animated HTML outputs, prompts, and settings. Side-by-side examples; no scores or rankings."
+  },
+  {
     "id": "pricepertoken",
     "url": "https://pricepertoken.com/",
     "tags": ["pricing", "leaderboard", "coding"]

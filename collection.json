@@ -247,6 +247,13 @@
     "wait": 5000
   },
   {
+    "id": "therouter-benchmarks",
+    "name": "TheRouter Production Benchmarks",
+    "url": "https://therouter.ai/benchmarks/",
+    "tags": ["benchmarks", "comparison"],
+    "description": "Compare observed success rates, time to first token, and output throughput across models on TheRouter production traffic, with sample-size ranges and a public JSON snapshot."
+  },
+  {
     "id": "tokencost",
     "url": "https://tokencost.app/pricing",
     "tags": ["pricing", "comparison"]

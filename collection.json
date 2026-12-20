@@ -124,6 +124,13 @@
     "description": "Catalog of open-weight and frontier models, filterable by creator, modality, context window, parameter count, license and serving status, with benchmark scores by suite and a side-by-side compare of up to four models."
   },
   {
+    "id": "kunavo",
+    "name": "Kunavo LLM Cost Calculator",
+    "url": "https://kunavo.com/tools/llm-cost-calculator",
+    "tags": ["calculator", "comparison", "pricing"],
+    "description": "Compare monthly GPT and Claude API costs at a fixed workload. Shows estimates at Kunavo rates alongside provider list prices."
+  },
+  {
     "id": "leadscalc",
     "url": "https://www.leadscalc.com/calculators/ai/api-cost-estimator",
     "tags": ["pricing", "calculator", "benchmarks"]

@@ -154,7 +154,7 @@
       "benchmarks"
     ],
     "name": "BenchLM",
-    "description": "Compare 1085 AI models across 885 benchmarks, with 226 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
+    "description": "Compare 1087 AI models across 885 benchmarks, with 226 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
     "icon": "https://benchlm.ai/favicon.svg",
     "screenshot": "/shots/benchlm.jpg",
     "enable": true
@@ -348,6 +348,20 @@
     "enable": true
   },
   {
+    "id": "llmcost-tech",
+    "url": "https://llmcost.tech/",
+    "tags": [
+      "pricing",
+      "calculator",
+      "comparison"
+    ],
+    "name": "LLM Price Hub",
+    "description": "Calculate what 113 LLM APIs cost for your tokens and requests per day. Prices from 12 providers' official pricing pages, each with source link and check date.",
+    "icon": "https://llmcost.tech/icon.png?icon.1olhxxtpey9ab.png",
+    "screenshot": "/shots/llmcost-tech.jpg",
+    "enable": true
+  },
+  {
     "id": "llmeconomics",
     "url": "https://llmeconomics.app/leaderboard",
     "tags": [
@@ -478,7 +492,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of December 20, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 240T tokens, followed by SubQ Savant 1.4 (42T) and Muse Ember 1.1 (26T).",
+    "description": "As of December 20, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 246T tokens, followed by SubQ Savant 1.4 (43T) and Muse Ember 1.1 (26T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true

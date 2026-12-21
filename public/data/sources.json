@@ -506,7 +506,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of December 21, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 240T tokens, followed by SubQ Savant 1.4 (43T) and Muse Ember 1.1 (21T).",
+    "description": "As of December 21, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 244T tokens, followed by SubQ Savant 1.4 (44T) and Muse Ember 1.1 (22T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true

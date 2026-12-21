@@ -526,6 +526,18 @@
     "enable": true
   },
   {
+    "id": "pelican-benchmark",
+    "url": "https://pelicanbenchmark.com/comparisons",
+    "tags": [
+      "comparison"
+    ],
+    "name": "Pelican Benchmark",
+    "description": "Community gallery comparing how different language models draw a pelican riding a bicycle, with static SVG and animated HTML outputs, prompts, and settings. Side-by-side examples; no scores or rankings.",
+    "icon": "https://pelicanbenchmark.com/favicon.ico",
+    "screenshot": "/shots/pelican-benchmark.jpg",
+    "enable": true
+  },
+  {
     "id": "pricepertoken",
     "url": "https://pricepertoken.com/",
     "tags": [

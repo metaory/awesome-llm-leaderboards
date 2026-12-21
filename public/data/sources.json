@@ -267,6 +267,20 @@
     "enable": true
   },
   {
+    "id": "kunavo",
+    "url": "https://kunavo.com/tools/llm-cost-calculator",
+    "tags": [
+      "calculator",
+      "comparison",
+      "pricing"
+    ],
+    "name": "Kunavo LLM Cost Calculator",
+    "description": "Compare monthly GPT and Claude API costs at a fixed workload. Shows estimates at Kunavo rates alongside provider list prices.",
+    "icon": "https://kunavo.com/favicon.ico?603d046c9a6fdfbb",
+    "screenshot": "/shots/kunavo.jpg",
+    "enable": true
+  },
+  {
     "id": "leadscalc",
     "url": "https://www.leadscalc.com/calculators/ai/api-cost-estimator",
     "tags": [
@@ -492,7 +506,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of December 20, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 246T tokens, followed by SubQ Savant 1.4 (43T) and Muse Ember 1.1 (26T).",
+    "description": "As of December 21, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 240T tokens, followed by SubQ Savant 1.4 (43T) and Muse Ember 1.1 (21T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true

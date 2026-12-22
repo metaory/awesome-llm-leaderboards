@@ -266,6 +266,11 @@
     "description": "Independent comparison and benchmark site ranking NSFW AI image, video, and chat models with side-by-side test runs and published methodology (not a generator)."
   },
   {
+    "id": "tech-meridian",
+    "url": "https://techmeridian.news/models/api-price-ranking",
+    "tags": ["pricing", "comparison"]
+  },
+  {
     "id": "theaggregate",
     "name": "The Aggregate",
     "url": "https://theaggregate.ai/models",

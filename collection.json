@@ -196,6 +196,13 @@
     "tags": ["pricing", "benchmarks", "comparison"]
   },
   {
+    "id": "mddb",
+    "name": "mddb",
+    "url": "https://mddb.cc/vs",
+    "tags": ["comparison", "coding"],
+    "description": "Same prompt, different models: the pages, games, SVGs and 3D scenes they built, open side by side and running in the browser. Each result names the coding agent, reasoning level and quantization. No scores or rankings."
+  },
+  {
     "id": "meetnewai-pricing",
     "name": "MeetNewAI LLM API Pricing",
     "url": "https://meetnewai.com/models/pricing",

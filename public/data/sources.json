@@ -154,7 +154,7 @@
       "benchmarks"
     ],
     "name": "BenchLM",
-    "description": "Compare 1087 AI models across 885 benchmarks, with 226 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
+    "description": "Compare 1096 AI models across 885 benchmarks, with 226 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
     "icon": "https://benchlm.ai/favicon.svg",
     "screenshot": "/shots/benchlm.jpg",
     "enable": true
@@ -370,7 +370,7 @@
       "comparison"
     ],
     "name": "LLM Price Hub",
-    "description": "Calculate what 113 LLM APIs cost for your tokens and requests per day. Prices from 12 providers' official pricing pages, each with source link and check date.",
+    "description": "Calculate what 115 LLM APIs cost for your tokens and requests per day. Prices from 12 providers' official pricing pages, each with source link and check date.",
     "icon": "https://llmcost.tech/icon.png?icon.1olhxxtpey9ab.png",
     "screenshot": "/shots/llmcost-tech.jpg",
     "enable": true
@@ -443,6 +443,19 @@
     "enable": true
   },
   {
+    "id": "mddb",
+    "url": "https://mddb.cc/vs",
+    "tags": [
+      "comparison",
+      "coding"
+    ],
+    "name": "mddb",
+    "description": "Same prompt, different models: the pages, games, SVGs and 3D scenes they built, open side by side and running in the browser. Each result names the coding agent, reasoning level and quantization. No scores or rankings.",
+    "icon": "https://mddb.cc/icon.png?330e4296270db162",
+    "screenshot": "/shots/mddb.jpg",
+    "enable": true
+  },
+  {
     "id": "meetnewai-pricing",
     "url": "https://meetnewai.com/models/pricing",
     "tags": [
@@ -506,7 +519,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of December 21, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 244T tokens, followed by SubQ Savant 1.4 (44T) and Muse Ember 1.1 (22T).",
+    "description": "As of December 22, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 247T tokens, followed by SubQ Savant 1.4 (45T) and Muse Ember 1.1 (16T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true

@@ -167,7 +167,7 @@
       "comparison"
     ],
     "name": "CloudQuell",
-    "description": "Compare API pricing for 79 LLMs from 8 providers (Anthropic, OpenAI, Google, xAI and more): input, output, cached and batch rates per 1M tokens.",
+    "description": "Compare API pricing for 84 LLMs from 8 providers (Anthropic, OpenAI, Google, xAI and more): input, output, cached and batch rates per 1M tokens.",
     "icon": "https://cloud.cloudquell.com/favicon.svg",
     "screenshot": "/shots/cloudquell.jpg",
     "enable": true
@@ -223,6 +223,20 @@
     "description": "Input and output prices per million tokens for 20 frontier and open models on each provider that lists them, with European endpoints marked and the cheapest European option where one exists. Dated snapshot with a JSON download.",
     "icon": "https://standardcompute.com/favicon.ico?favicon.0wy1i_aonch8s.ico",
     "screenshot": "/shots/european-llm-price-index.jpg",
+    "enable": true
+  },
+  {
+    "id": "formguide",
+    "url": "https://formguide.dev/",
+    "tags": [
+      "leaderboard",
+      "pricing",
+      "comparison"
+    ],
+    "name": "Formguide",
+    "description": "Plots LLMs by benchmark score against price or speed and lists the ones no cheaper or faster model beats, with OpenRouter IDs. Also covers image, embedding and decision models. Updated every four hours, with a free API.",
+    "icon": "https://formguide.dev/favicon.ico?favicon.12wckdsfh93wc.ico",
+    "screenshot": "/shots/formguide.jpg",
     "enable": true
   },
   {
@@ -519,7 +533,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of December 22, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 263T tokens, followed by SubQ Savant 1.4 (48T) and Muse Ember 1.1 (17T).",
+    "description": "As of December 23, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 280T tokens, followed by SubQ Savant 1.4 (54T) and Muse Ember 1.1 (16T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true
@@ -533,7 +547,7 @@
       "catalog"
     ],
     "name": "OpenRouter",
-    "description": "Compare 700+ LLMs from OpenAI, Anthropic, Google, Meta and more - pricing, context length, and benchmarks side by side, all through one API.",
+    "description": "Compare 800+ LLMs from OpenAI, Anthropic, Google, Meta and more - pricing, context length, and benchmarks side by side, all through one API.",
     "icon": "https://openrouter.ai/favicon/glyph.png",
     "screenshot": "/shots/openrouter.jpg",
     "enable": true

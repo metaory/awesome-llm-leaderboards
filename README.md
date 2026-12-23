@@ -58,10 +58,11 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [Arena](https://arena.ai/leaderboard/code/webdev)
 - [Artificial Analysis](https://artificialanalysis.ai/) - Comparison and analysis of AI models and API hosting providers. Independent benchmarks across key performance metrics including quality, price, time per task & latency.
 - [BenchLM](https://benchlm.ai/) - Compare 1098 AI models across 886 benchmarks, with 227 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.
-- [CloudQuell](https://cloud.cloudquell.com/llm/?status=ga) - Compare API pricing for 79 LLMs from 8 providers (Anthropic, OpenAI, Google, xAI and more): input, output, cached and batch rates per 1M tokens.
+- [CloudQuell](https://cloud.cloudquell.com/llm/?status=ga) - Compare API pricing for 84 LLMs from 8 providers (Anthropic, OpenAI, Google, xAI and more): input, output, cached and batch rates per 1M tokens.
 - [Comparity](https://comparity.ai/leaderboard.html)
 - [Compute Comparison](https://computecomparison.com/compare-two-llm-providers) - Compare any two LLM API providers side-by-side on input/output token pricing, latency, throughput, and context window. Covers OpenAI, Anthropic, Google, Groq, and 14+ more.
 - [EmproIT](https://emproit.com/tools/llm-cost-calculator/) - Compare AI API costs across OpenAI, Anthropic, Google, Mistral. Daily, monthly, annual projections. Free, no signup.
+- [Formguide](https://formguide.dev/) - Plots LLMs by benchmark score against price or speed and lists the ones no cheaper or faster model beats, with OpenRouter IDs. Also covers image, embedding and decision models. Updated every four hours, with a free API.
 - [AI Model API Directory | GetLLMs](https://getllms.org/ai-model-api-directory) - Compare AI model APIs by modality, provider, pricing, context window, output limits, reasoning support, tool calling, and open-weights status.
 - [Inferbase model catalog](https://inferbase.ai/models) - Catalog of open-weight and frontier models, filterable by creator, modality, context window, parameter count, license and serving status, with benchmark scores by suite and a side-by-side compare of up to four models.
 - [Kunavo LLM Cost Calculator](https://kunavo.com/tools/llm-cost-calculator) - Compare monthly GPT and Claude API costs at a fixed workload. Shows estimates at Kunavo rates alongside provider list prices.
@@ -82,8 +83,8 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [ModelBenchmark](https://modelbenchmark.io/) - Independent ranking of 202 AI models from 16 public benchmarks, plus prices, context windows, and release dates for 2,406 models.
 - [modelgrep](https://modelgrep.com/) - Find the best AI model for your use case: 300+ LLMs ranked by benchmarks, live speed, latency and price. Filter by cost, licence, context or capability - updated hourly.
 - [Models Rank](https://modelsrank.org/en/) - Minimal AI model leaderboard that answers three questions: which model is smartest, fastest and cheapest. Aggregates public third-party benchmarks (Artificial Analysis, Arena), updated weekly. Open source.
-- [OpenCode Data](https://opencode.ai/data/) - As of December 22, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 263T tokens, followed by SubQ Savant 1.4 (48T) and Muse Ember 1.1 (17T).
-- [OpenRouter](https://openrouter.ai/models) - Compare 700+ LLMs from OpenAI, Anthropic, Google, Meta and more - pricing, context length, and benchmarks side by side, all through one API.
+- [OpenCode Data](https://opencode.ai/data/) - As of December 23, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 280T tokens, followed by SubQ Savant 1.4 (54T) and Muse Ember 1.1 (16T).
+- [OpenRouter](https://openrouter.ai/models) - Compare 800+ LLMs from OpenAI, Anthropic, Google, Meta and more - pricing, context length, and benchmarks side by side, all through one API.
 - [Pelican Benchmark](https://pelicanbenchmark.com/comparisons) - Community gallery comparing how different language models draw a pelican riding a bicycle, with static SVG and animated HTML outputs, prompts, and settings. Side-by-side examples; no scores or rankings.
 - [Just a moment...](https://pricepertoken.com/)
 - [RankLLMs](https://rankllms.com/) - Independent blog covering AI models and large language models: head-to-head comparisons, stealth model opinions, reviews, and release news.

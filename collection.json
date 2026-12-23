@@ -105,6 +105,13 @@
     "description": "Input and output prices per million tokens for 20 frontier and open models on each provider that lists them, with European endpoints marked and the cheapest European option where one exists. Dated snapshot with a JSON download."
   },
   {
+    "id": "formguide",
+    "name": "Formguide",
+    "url": "https://formguide.dev/",
+    "tags": ["leaderboard", "pricing", "comparison"],
+    "description": "Plots LLMs by benchmark score against price or speed and lists the ones no cheaper or faster model beats, with OpenRouter IDs. Also covers image, embedding and decision models. Updated every four hours, with a free API."
+  },
+  {
     "id": "geekindata-ai",
     "name": "GeekInData AI",
     "url": "https://ai.geekindata.com/ai-api-pricing",

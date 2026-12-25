@@ -76,6 +76,12 @@
     "tags": ["leaderboard", "benchmarks"]
   },
   {
+    "id": "best-at-what",
+    "name": "Best at What",
+    "url": "https://pinpoint-ai-47c.pages.dev/compare/",
+    "tags": ["comparison", "calculator"]
+  },
+  {
     "id": "cloudquell",
     "url": "https://cloud.cloudquell.com/llm/?status=ga",
     "tags": ["pricing", "comparison"]

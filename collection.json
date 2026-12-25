@@ -155,6 +155,13 @@
     "tags": ["benchmarks", "leaderboard", "coding"]
   },
   {
+    "id": "llm-rank",
+    "name": "榜单跟踪 (LLM Rank)",
+    "url": "https://rank.seqandchem.com/",
+    "tags": ["leaderboard", "benchmarks", "coding", "comparison"],
+    "description": "Chinese-language aggregator that shows 23 public leaderboards side by side without computing its own combined ranking: overall rankings (Arena, Artificial Analysis, LiveBench, Epoch AI), coding and agent boards (Arena WebDev, Arena Agent, Terminal-Bench), image generation and editing, video generation, and open-weights boards. Synced daily at 12:00 Shanghai time, with per-model pages and a weekly column."
+  },
+  {
     "id": "llm-versus-calc",
     "name": "LLM Versus API Cost Calculator",
     "url": "https://llmversus.vercel.app/tools/api-cost-calculator/",

@@ -154,7 +154,7 @@
       "benchmarks"
     ],
     "name": "BenchLM",
-    "description": "Compare 1098 AI models across 886 benchmarks, with 227 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
+    "description": "Compare 1110 AI models across 886 benchmarks, with 227 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
     "icon": "https://benchlm.ai/favicon.svg",
     "screenshot": "/shots/benchlm.jpg",
     "enable": true
@@ -370,7 +370,7 @@
       "comparison"
     ],
     "name": "LLM Cost Hub",
-    "description": "Search, filter, and compare LLM API pricing across major providers in one place.",
+    "description": "Compare live LLM API token pricing, 3:1 blended cost, cached-input discounts, context windows, and free tiers across 150+ models from OpenAI, Anthropic Claude, Google Gemini, DeepSeek, and OpenRouter.",
     "icon": "https://llmcosthub.com/favicon.svg",
     "screenshot": "/shots/llmcosthub.jpg",
     "enable": true
@@ -384,7 +384,7 @@
       "comparison"
     ],
     "name": "LLM Price Hub",
-    "description": "Calculate what 115 LLM APIs cost for your tokens and requests per day. Prices from 12 providers' official pricing pages, each with source link and check date.",
+    "description": "Calculate what 116 LLM APIs cost for your tokens and requests per day. Prices from 12 providers' official pricing pages, each with source link and check date.",
     "icon": "https://llmcost.tech/icon.png?icon.1olhxxtpey9ab.png",
     "screenshot": "/shots/llmcost-tech.jpg",
     "enable": true
@@ -425,7 +425,7 @@
       "comparison"
     ],
     "name": "LLM Registry",
-    "description": "Compare input and output prices, estimate your monthly token bill and explore LLM benchmarks.",
+    "description": "Compare input and output prices, estimate your monthly token bill and check model features and limits.",
     "icon": "https://llm-registry.com/registry.svg",
     "screenshot": "/shots/llmregistry.jpg",
     "enable": true
@@ -533,7 +533,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of December 23, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 280T tokens, followed by SubQ Savant 1.4 (54T) and Muse Ember 1.1 (16T).",
+    "description": "As of December 28, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 269T tokens, followed by SubQ Savant 1.4 (19T) and Muse Ember 1.1 (16T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true

@@ -154,9 +154,22 @@
       "benchmarks"
     ],
     "name": "BenchLM",
-    "description": "Compare 1110 AI models across 886 benchmarks, with 227 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
+    "description": "Compare 1122 AI models across 886 benchmarks, with 232 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.",
     "icon": "https://benchlm.ai/favicon.svg",
     "screenshot": "/shots/benchlm.jpg",
+    "enable": true
+  },
+  {
+    "id": "best-at-what",
+    "url": "https://pinpoint-ai-47c.pages.dev/compare/",
+    "tags": [
+      "comparison",
+      "calculator"
+    ],
+    "name": "Best at What",
+    "description": "37 current AI models: pull your budget and the amount of work and see which gives the best result for the money.",
+    "icon": "https://pinpoint-ai-47c.pages.dev/icon.svg",
+    "screenshot": "/shots/best-at-what.jpg",
     "enable": true
   },
   {
@@ -196,6 +209,20 @@
     "description": "Compare any two LLM API providers side-by-side on input/output token pricing, latency, throughput, and context window. Covers OpenAI, Anthropic, Google, Groq, and 14+ more.",
     "icon": "https://computecomparison.com/favicon.svg",
     "screenshot": "/shots/compute-comparison.jpg",
+    "enable": true
+  },
+  {
+    "id": "droprouter",
+    "url": "https://droprouter.com/llm-cost-calculator",
+    "tags": [
+      "calculator",
+      "comparison",
+      "pricing"
+    ],
+    "name": "DropRouter LLM API Cost Calculator",
+    "description": "Compare what the same input and output token workload would cost across text models at current DropRouter rates. Assumes uncached requests.",
+    "icon": "https://droprouter.com/mark.svg",
+    "screenshot": "/shots/droprouter.jpg",
     "enable": true
   },
   {
@@ -334,6 +361,21 @@
     "description": "LiveBench 2.0 - a challenging, contamination-free long-horizon AI benchmark. Models do real work (decks, research reports, bug fixes, apps that run for hours) and we grade what they hand back.",
     "icon": "https://livebench.ai/favicon.ico",
     "screenshot": "/shots/livebench.jpg",
+    "enable": true
+  },
+  {
+    "id": "llm-rank",
+    "url": "https://rank.seqandchem.com/",
+    "tags": [
+      "leaderboard",
+      "benchmarks",
+      "coding",
+      "comparison"
+    ],
+    "name": "榜单跟踪 (LLM Rank)",
+    "description": "Chinese-language aggregator that shows 23 public leaderboards side by side without computing its own combined ranking: overall rankings (Arena, Artificial Analysis, LiveBench, Epoch AI), coding and agent boards (Arena WebDev, Arena Agent, Terminal-Bench), image generation and editing, video generation, and open-weights boards. Synced daily at 12:00 Shanghai time, with per-model pages and a weekly column.",
+    "icon": "https://rank.seqandchem.com/favicon.svg",
+    "screenshot": "/shots/llm-rank.jpg",
     "enable": true
   },
   {
@@ -533,7 +575,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of December 28, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 269T tokens, followed by SubQ Savant 1.4 (19T) and Muse Ember 1.1 (16T).",
+    "description": "As of January 1, 2027, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 269T tokens, followed by Muse Ember 1.1 (16T) and Hy4.1 flash (15T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true

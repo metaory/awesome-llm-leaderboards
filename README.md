@@ -57,10 +57,11 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [aivs.tv](https://aivs.tv/vs/) - Side-by-side AI model matchups built from posts on X where both models got the same prompt, with outputs shown as video and reported cost and time.
 - [Arena](https://arena.ai/leaderboard/code/webdev)
 - [Artificial Analysis](https://artificialanalysis.ai/) - Comparison and analysis of AI models and API hosting providers. Independent benchmarks across key performance metrics including quality, price, time per task & latency.
-- [BenchLM](https://benchlm.ai/) - Compare 1110 AI models across 886 benchmarks, with 227 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.
+- [BenchLM](https://benchlm.ai/) - Compare 1122 AI models across 886 benchmarks, with 232 ranked scores, source evidence, API pricing, context windows, runtime, and head-to-head pages.
 - [CloudQuell](https://cloud.cloudquell.com/llm/?status=ga) - Compare API pricing for 84 LLMs from 8 providers (Anthropic, OpenAI, Google, xAI and more): input, output, cached and batch rates per 1M tokens.
 - [Comparity](https://comparity.ai/leaderboard.html)
 - [Compute Comparison](https://computecomparison.com/compare-two-llm-providers) - Compare any two LLM API providers side-by-side on input/output token pricing, latency, throughput, and context window. Covers OpenAI, Anthropic, Google, Groq, and 14+ more.
+- [DropRouter LLM API Cost Calculator](https://droprouter.com/llm-cost-calculator) - Compare what the same input and output token workload would cost across text models at current DropRouter rates. Assumes uncached requests.
 - [EmproIT](https://emproit.com/tools/llm-cost-calculator/) - Compare AI API costs across OpenAI, Anthropic, Google, Mistral. Daily, monthly, annual projections. Free, no signup.
 - [Formguide](https://formguide.dev/) - Plots LLMs by benchmark score against price or speed and lists the ones no cheaper or faster model beats, with OpenRouter IDs. Also covers image, embedding and decision models. Updated every four hours, with a free API.
 - [AI Model API Directory | GetLLMs](https://getllms.org/ai-model-api-directory) - Compare AI model APIs by modality, provider, pricing, context window, output limits, reasoning support, tool calling, and open-weights status.
@@ -83,10 +84,12 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [ModelBenchmark](https://modelbenchmark.io/) - Independent ranking of 202 AI models from 16 public benchmarks, plus prices, context windows, and release dates for 2,406 models.
 - [modelgrep](https://modelgrep.com/) - Find the best AI model for your use case: 300+ LLMs ranked by benchmarks, live speed, latency and price. Filter by cost, licence, context or capability - updated hourly.
 - [Models Rank](https://modelsrank.org/en/) - Minimal AI model leaderboard that answers three questions: which model is smartest, fastest and cheapest. Aggregates public third-party benchmarks (Artificial Analysis, Arena), updated weekly. Open source.
-- [OpenCode Data](https://opencode.ai/data/) - As of December 28, 2026, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 269T tokens, followed by SubQ Savant 1.4 (19T) and Muse Ember 1.1 (16T).
+- [OpenCode Data](https://opencode.ai/data/) - As of January 1, 2027, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 269T tokens, followed by Muse Ember 1.1 (16T) and Hy4.1 flash (15T).
 - [OpenRouter](https://openrouter.ai/models) - Compare 800+ LLMs from OpenAI, Anthropic, Google, Meta and more - pricing, context length, and benchmarks side by side, all through one API.
 - [Pelican Benchmark](https://pelicanbenchmark.com/comparisons) - Community gallery comparing how different language models draw a pelican riding a bicycle, with static SVG and animated HTML outputs, prompts, and settings. Side-by-side examples; no scores or rankings.
+- [Best at What](https://pinpoint-ai-47c.pages.dev/compare/) - 37 current AI models: pull your budget and the amount of work and see which gives the best result for the money.
 - [Just a moment...](https://pricepertoken.com/)
+- [榜单跟踪 (LLM Rank)](https://rank.seqandchem.com/) - Chinese-language aggregator that shows 23 public leaderboards side by side without computing its own combined ranking: overall rankings (Arena, Artificial Analysis, LiveBench, Epoch AI), coding and agent boards (Arena WebDev, Arena Agent, Terminal-Bench), image generation and editing, video generation, and open-weights boards. Synced daily at 12:00 Shanghai time, with per-model pages and a weekly column.
 - [RankLLMs](https://rankllms.com/) - Independent blog covering AI models and large language models: head-to-head comparisons, stealth model opinions, reviews, and release news.
 - [Spicy Lab](https://spicyapi.app) - Independent comparison and benchmark site ranking NSFW AI image, video, and chat models with side-by-side test runs and published methodology (not a generator).
 - [European LLM Price Index](https://standardcompute.com/european-llm-price-index) - Input and output prices per million tokens for 20 frontier and open models on each provider that lists them, with European endpoints marked and the cheapest European option where one exists. Dated snapshot with a JSON download.

@@ -39,16 +39,17 @@
     "enable": true
   },
   {
-    "id": "aihot",
-    "url": "https://aihot.news/leaderboard",
+    "id": "getllms",
+    "url": "https://getllms.org/ai-model-api-directory",
     "tags": [
-      "leaderboard",
-      "benchmarks",
+      "catalog",
+      "pricing",
       "comparison"
     ],
-    "name": "AIHOT Model Leaderboard",
-    "description": "Chinese-language model rankings compare published benchmark results across reasoning, coding and other tasks.",
-    "screenshot": "/shots/aihot.jpg",
+    "name": "AI Model API Directory | GetLLMs",
+    "description": "Compare AI model APIs by modality, provider, pricing, context window, output limits, reasoning support, tool calling, and open-weights status.",
+    "icon": "https://getllms.org/favicon.ico",
+    "screenshot": "/shots/getllms.jpg",
     "enable": true
   },
   {
@@ -64,6 +65,19 @@
     "description": "Independent LLM benchmark guide and verified API pricing comparison covering MMLU-Pro, GPQA, SWE-bench, and LMArena alongside a monthly workload, prompt-cache, and 50% batch cost simulator with JSON/CSV exports.",
     "icon": "https://aimodelcomparison.net/drp5/icon.ce541bb75c.svg",
     "screenshot": "/shots/aimodelcomparison.jpg",
+    "enable": true
+  },
+  {
+    "id": "aihot",
+    "url": "https://aihot.news/leaderboard",
+    "tags": [
+      "leaderboard",
+      "benchmarks",
+      "comparison"
+    ],
+    "name": "AIHOT Model Leaderboard",
+    "description": "Chinese-language model rankings compare published benchmark results across reasoning, coding and other tasks.",
+    "screenshot": "/shots/aihot.jpg",
     "enable": true
   },
   {
@@ -280,20 +294,6 @@
     "enable": true
   },
   {
-    "id": "getllms",
-    "url": "https://getllms.org/ai-model-api-directory",
-    "tags": [
-      "catalog",
-      "pricing",
-      "comparison"
-    ],
-    "name": "AI Model API Directory | GetLLMs",
-    "description": "Compare AI model APIs by modality, provider, pricing, context window, output limits, reasoning support, tool calling, and open-weights status.",
-    "icon": "https://getllms.org/favicon.ico",
-    "screenshot": "/shots/getllms.jpg",
-    "enable": true
-  },
-  {
     "id": "inferbase-models",
     "url": "https://inferbase.ai/models",
     "tags": [
@@ -364,47 +364,6 @@
     "enable": true
   },
   {
-    "id": "llm-rank",
-    "url": "https://rank.seqandchem.com/",
-    "tags": [
-      "leaderboard",
-      "benchmarks",
-      "coding",
-      "comparison"
-    ],
-    "name": "榜单跟踪 (LLM Rank)",
-    "description": "Chinese-language aggregator that shows 23 public leaderboards side by side without computing its own combined ranking: overall rankings (Arena, Artificial Analysis, LiveBench, Epoch AI), coding and agent boards (Arena WebDev, Arena Agent, Terminal-Bench), image generation and editing, video generation, and open-weights boards. Synced daily at 12:00 Shanghai time, with per-model pages and a weekly column.",
-    "icon": "https://rank.seqandchem.com/favicon.svg",
-    "screenshot": "/shots/llm-rank.jpg",
-    "enable": true
-  },
-  {
-    "id": "llm-versus-calc",
-    "url": "https://llmversus.vercel.app/tools/api-cost-calculator/",
-    "tags": [
-      "calculator",
-      "pricing",
-      "comparison"
-    ],
-    "name": "LLM Versus API Cost Calculator",
-    "description": "",
-    "screenshot": "/shots/llm-versus-calc.jpg",
-    "enable": true
-  },
-  {
-    "id": "llmcompare",
-    "url": "https://llmcompare.dev/browse",
-    "tags": [
-      "comparison",
-      "catalog"
-    ],
-    "name": "LLMCompare",
-    "description": "Browse and compare pricing for all LLM models. Sort by price, context window, speed, and more.",
-    "icon": "https://llmcompare.dev/favicon.ico?favicon.0x3dzn~oxb6tn.ico",
-    "screenshot": "/shots/llmcompare.jpg",
-    "enable": true
-  },
-  {
     "id": "llmcosthub",
     "url": "https://llmcosthub.com/pricing/",
     "tags": [
@@ -432,33 +391,6 @@
     "enable": true
   },
   {
-    "id": "llmeconomics",
-    "url": "https://llmeconomics.app/leaderboard",
-    "tags": [
-      "pricing",
-      "leaderboard"
-    ],
-    "name": "404: NOT_FOUND",
-    "description": "",
-    "screenshot": "/shots/llmeconomics.jpg",
-    "enable": true
-  },
-  {
-    "id": "llming",
-    "url": "https://llm.ing/",
-    "tags": [
-      "pricing",
-      "benchmarks",
-      "leaderboard",
-      "comparison"
-    ],
-    "name": "llm.ing",
-    "description": "LLM benchmarks, prices, and comparisons - aggregated from public sources with per-score provenance.",
-    "icon": "https://llm.ing/favicon.svg",
-    "screenshot": "/shots/llming.jpg",
-    "enable": true
-  },
-  {
     "id": "llmregistry",
     "url": "https://llm-registry.com/",
     "tags": [
@@ -483,6 +415,59 @@
     "description": "Compare AI models by the coding benchmark index, with version-specific results, pricing, context and separate historical arena comparisons.",
     "icon": "https://llm-stats.com/favicon.ico",
     "screenshot": "/shots/llmstats.jpg",
+    "enable": true
+  },
+  {
+    "id": "llm-versus-calc",
+    "url": "https://llmversus.vercel.app/tools/api-cost-calculator/",
+    "tags": [
+      "calculator",
+      "pricing",
+      "comparison"
+    ],
+    "name": "LLM Versus API Cost Calculator",
+    "description": "",
+    "screenshot": "/shots/llm-versus-calc.jpg",
+    "enable": true
+  },
+  {
+    "id": "llming",
+    "url": "https://llm.ing/",
+    "tags": [
+      "pricing",
+      "benchmarks",
+      "leaderboard",
+      "comparison"
+    ],
+    "name": "llm.ing",
+    "description": "LLM benchmarks, prices, and comparisons - aggregated from public sources with per-score provenance.",
+    "icon": "https://llm.ing/favicon.svg",
+    "screenshot": "/shots/llming.jpg",
+    "enable": true
+  },
+  {
+    "id": "llmcompare",
+    "url": "https://llmcompare.dev/browse",
+    "tags": [
+      "comparison",
+      "catalog"
+    ],
+    "name": "LLMCompare",
+    "description": "Browse and compare pricing for all LLM models. Sort by price, context window, speed, and more.",
+    "icon": "https://llmcompare.dev/favicon.ico?favicon.0x3dzn~oxb6tn.ico",
+    "screenshot": "/shots/llmcompare.jpg",
+    "enable": true
+  },
+  {
+    "id": "llmeconomics",
+    "url": "https://llmeconomics.app/leaderboard",
+    "tags": [
+      "pricing",
+      "leaderboard"
+    ],
+    "name": "llmeconomics.app",
+    "description": "",
+    "screenshot": "/shots/llmeconomics.jpg",
     "enable": true
   },
   {
@@ -614,7 +599,7 @@
       "leaderboard",
       "coding"
     ],
-    "name": "Just a moment...",
+    "name": "pricepertoken.com",
     "description": "",
     "screenshot": "/shots/pricepertoken.jpg",
     "enable": true
@@ -807,6 +792,21 @@
     "description": "LLMs play a team word-association game against each other; every clue graded and every guess judged. Ratings per model, replays, and the 376-game dataset on Hugging Face.",
     "icon": "https://wordspies.com/favicon.ico",
     "screenshot": "/shots/word-spies-arena.jpg",
+    "enable": true
+  },
+  {
+    "id": "llm-rank",
+    "url": "https://rank.seqandchem.com/",
+    "tags": [
+      "leaderboard",
+      "benchmarks",
+      "coding",
+      "comparison"
+    ],
+    "name": "榜单跟踪 (LLM Rank)",
+    "description": "Chinese-language aggregator that shows 23 public leaderboards side by side without computing its own combined ranking: overall rankings (Arena, Artificial Analysis, LiveBench, Epoch AI), coding and agent boards (Arena WebDev, Arena Agent, Terminal-Bench), image generation and editing, video generation, and open-weights boards. Synced daily at 12:00 Shanghai time, with per-model pages and a weekly column.",
+    "icon": "https://rank.seqandchem.com/favicon.svg",
+    "screenshot": "/shots/llm-rank.jpg",
     "enable": true
   }
 ]

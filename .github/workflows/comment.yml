@@ -13,8 +13,7 @@ jobs:
   thanks:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - name: thanks
+      - name: Comment
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -22,8 +21,8 @@ jobs:
           LINK: ${{ github.server_url }}/${{ github.repository }}/blob/${{ github.event.pull_request.base.ref }}/README.md#contribute-a-source
         run: |
           marker='<!-- contribute -->'
-          id=$(gh api "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments" --jq "map(select(.body | startswith(\"$marker\")))[0].id // empty")
-          [ -n "$id" ] && exit 0
+          exists=$(gh api "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments" --jq "any(.body; startswith(\"${marker}\"))")
+          [ "$exists" = "true" ] && exit 0
           body="${marker}
           Thanks.
 
@@ -31,4 +30,3 @@ jobs:
 
           \`name\`, \`description\`, \`icon\`, and \`wait\` are optional. Override them if you wish."
           gh pr comment "$PR" --body "$body"
-          exit 0

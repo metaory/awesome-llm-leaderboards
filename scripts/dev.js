@@ -1,29 +1,24 @@
-import { spawn } from 'node:child_process'
-import { watch } from 'node:fs'
+import { spawn } from "node:child_process";
+import { watch } from "node:fs";
 
-let running = false
-let queued = false
-let timer
+const collect = () =>
+  new Promise((resolve) => {
+    spawn("pnpm", ["collect"], { stdio: "inherit", env: process.env }).on("exit", resolve);
+  });
 
-const collect = () => new Promise(resolve => {
-  spawn('pnpm', ['collect'], { stdio: 'inherit' }).on('exit', resolve)
-})
+const debounce = (fn, ms) => {
+  let timer;
+  return (...args) => {
+    clearTimeout(timer);
+    timer = setTimeout(() => fn(...args), ms);
+  };
+};
 
-const run = async () => {
-  if (running) return queued = true
-  running = true
-  await collect()
-  running = false
-  if (!queued) return
-  queued = false
-  return run()
-}
+let tail = collect();
 
-const schedule = () => {
-  clearTimeout(timer)
-  timer = setTimeout(run, 300)
-}
+const schedule = debounce(() => {
+  tail = tail.then(collect);
+}, 300);
 
-await run()
-watch('collection.json', schedule)
-spawn('vite', { stdio: 'inherit' })
+watch("collection.json", schedule);
+spawn("vite", { stdio: "inherit" });

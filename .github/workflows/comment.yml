@@ -2,7 +2,7 @@ name: Comment
 
 on:
   pull_request_target:
-    types: [opened]
+    types: [opened, reopened]
     paths: [collection.json]
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
           LINK: ${{ github.server_url }}/${{ github.repository }}/blob/${{ github.event.pull_request.base.ref }}/README.md#contribute-a-source
         run: |
           marker='<!-- contribute -->'
-          id=$(gh api "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments" --jq "map(select(.body | startswith(\"$marker\"))) | .[0].id")
+          id=$(gh api "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments" --jq "map(select(.body | startswith(\"$marker\")))[0].id // empty")
           [ -n "$id" ] && exit 0
           body="${marker}
           Thanks.

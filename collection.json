@@ -364,6 +364,13 @@
     "wait": 5000
   },
   {
+    "id": "whichai",
+    "url": "https://whichai.one/rankings",
+    "tags": ["leaderboard", "pricing", "comparison"],
+    "name": "WhichAI",
+    "description": "Compares AI models by score, price per provider, speed, outages and shutdown dates. Free, no account."
+  },
+  {
     "id": "word-spies-arena",
     "url": "https://wordspies.com/arena",
     "tags": ["leaderboard", "benchmarks"],

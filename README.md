@@ -34,7 +34,7 @@ One site, one entry. Unique `id`, `url`. Tags from: `benchmarks`, `calculator`, 
 Name, description, icon: inferred on collect. Override when page metadata is wrong, missing. Optional `wait` (ms): slow pages finish before screenshot
 
 Open a PR. CI: metadata, screenshots, Sources list
-Locally: `npm run collect` then `npm run readme`
+Locally: `pnpm collect` then `pnpm readme`
 
 ## How it works
 

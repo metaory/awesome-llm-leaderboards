@@ -6,7 +6,7 @@ let queued = false
 let timer
 
 const collect = () => new Promise(resolve => {
-  spawn('npm', ['run', 'collect'], { stdio: 'inherit' }).on('exit', resolve)
+  spawn('pnpm', ['collect'], { stdio: 'inherit' }).on('exit', resolve)
 })
 
 const run = async () => {

@@ -560,7 +560,7 @@
       "leaderboard"
     ],
     "name": "OpenCode Data",
-    "description": "As of January 1, 2027, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 278T tokens, followed by Muse Ember 1.1 (16T) and Hy4.1 flash (16T).",
+    "description": "As of January 1, 2027, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 283T tokens, followed by Muse Ember 1.1 (17T) and Hy4.1 flash (16T).",
     "icon": "https://opencode.ai/favicon-v3.ico",
     "screenshot": "/shots/opencode.jpg",
     "enable": true

@@ -8,12 +8,13 @@ const previous = await readFile('public/data/sources.json', 'utf8').then(JSON.pa
 const cached = Object.fromEntries(previous.map(item => [item.id, item]))
 const hasShot = id => access(`public/shots/${id}.jpg`).then(() => true).catch(() => false)
 const host = url => new URL(url).hostname.replace(/^www\./, '')
+const junk = /^(404\b|just a moment|attention required|access denied)/i
 const pick = (...values) => values
   .map(value => value?.trim().replaceAll('\u2014', '-').replaceAll('\u2013', '-'))
-  .find(Boolean) || ''
+  .find(value => value && !junk.test(value)) || ''
 
 const resolve = (item, scraped = {}) => {
-  const { wait, name, description, icon, ...rest } = item
+  const { wait: _wait, name, description, icon, ...rest } = item
   const resolved = {
     ...rest,
     name: pick(name, scraped.name, host(item.url)),
@@ -42,7 +43,8 @@ const scrape = async (context, item) => {
     ? { ...resolve(item, hit), screenshot: hit.screenshot, enable: true }
     : { ...resolve(item), enable: false }
   const { result, fresh } = await page.goto(item.url, { waitUntil: 'domcontentloaded', timeout: 30_000 })
-    .then(async () => {
+    .then(async response => {
+      if (!response?.ok()) throw new Error(`HTTP ${response?.status() ?? 'error'}`)
       if (item.wait) await new Promise(r => setTimeout(r, item.wait))
       const scraped = await page.evaluate(() => {
         const meta = (attr, key) => document.querySelector(`meta[${attr}="${key}"]`)?.content
@@ -106,4 +108,5 @@ for (const { item, skip } of plan) {
 }
 
 if (browser) await browser.close()
+sources.sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id))
 await writeFile('public/data/sources.json', `${JSON.stringify(sources, null, 2)}\n`)

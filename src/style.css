@@ -8,10 +8,12 @@
   --accent: #331199;
   --glass: color-mix(in oklab, white 72%, transparent);
   --glass-border: color-mix(in oklab, white 55%, #94a3b8);
+  --chip: color-mix(in oklab, white 42%, transparent);
   --accent-soft: color-mix(in oklab, #4f6ef7 18%, transparent);
   --glow: color-mix(in oklab, #4f6ef7 35%, transparent);
   --tag: color-mix(in oklab, #4f6ef7 12%, white);
   --muted: color-mix(in oklab, var(--ink) 55%, transparent);
+  --edge: 1.25rem;
   font-family: Manrope, system-ui, sans-serif;
   color: var(--ink);
   background:
@@ -34,6 +36,7 @@
   --accent: #4466ee;
   --glass: color-mix(in oklab, #1a2238 72%, transparent);
   --glass-border: color-mix(in oklab, white 14%, transparent);
+  --chip: color-mix(in oklab, #1a2238 45%, transparent);
   --accent-soft: color-mix(in oklab, #aa99ee 22%, transparent);
   --glow: color-mix(in oklab, #aa99ee 40%, transparent);
   --tag: color-mix(in oklab, #aa99ee 18%, #1a2238);
@@ -66,6 +69,7 @@ button {
   cursor: pointer;
 }
 .masthead,
+.toolbar,
 nav,
 .results,
 .favs,
@@ -74,12 +78,10 @@ nav,
   margin-inline: auto;
 }
 .toolbar {
-  position: fixed;
-  top: 1rem;
-  right: 1rem;
-  z-index: 40;
   display: flex;
+  justify-content: flex-end;
   gap: 0.5rem;
+  padding-block: 1rem;
   .theme,
   .github {
     box-sizing: border-box;
@@ -89,16 +91,19 @@ nav,
     place-items: center;
     line-height: 0;
     color: var(--ink);
-    background: transparent;
+    background: none;
     border: none;
+    border-radius: 1rem;
     backdrop-filter: blur(var(--blur));
-    box-shadow: 0 8px 24px color-mix(in oklab, black 8%, transparent);
     transition:
-      border-color 0.2s,
-      box-shadow 0.2s;
+      background 0.2s,
+      color 0.2s;
     text-decoration: none;
-    &:hover {
-      box-shadow: 0 8px 28px var(--glow);
+    &:hover,
+    &:focus-visible {
+      background: var(--accent);
+      color: white;
+      outline: none;
     }
     svg {
       width: 1.45rem;
@@ -108,7 +113,7 @@ nav,
   }
 }
 .masthead {
-  padding: 4.5rem 0 1.5rem;
+  padding: 1rem 0 1.5rem;
   display: grid;
   gap: 1rem;
   .brand {
@@ -118,7 +123,7 @@ nav,
     max-width: 18ch;
     color: var(--ink);
     font:
-      700 clamp(1.85rem, 5.5vw, 3.4rem)/1.05 Outfit,
+      700 clamp(1.85rem, 5.5vw, 3.4rem) / 1.05 Outfit,
       sans-serif;
     letter-spacing: -0.04em;
     text-decoration: none;
@@ -171,23 +176,25 @@ nav,
 }
 nav {
   position: sticky;
-  top: 0;
+  top: -10px;
   z-index: 30;
   display: flex;
   flex-wrap: nowrap;
   gap: 0.5rem;
+  padding: 0px 12px;
+  border-radius: 18px;
   padding-block: 0.85rem;
   margin-block: 0.25rem 1rem;
   overflow-x: auto;
   scrollbar-width: none;
   cursor: grab;
-  background: color-mix(in oklab, var(--paper) 78%, transparent);
+  background: color-mix(in oklab, black 40%, transparent);
   backdrop-filter: blur(var(--blur));
   mask-image: linear-gradient(
     90deg,
     transparent,
-    #000 1.25rem,
-    #000 calc(100% - 1.25rem),
+    #000 var(--edge),
+    #000 calc(100% - var(--edge)),
     transparent
   );
   &:active {
@@ -203,32 +210,31 @@ nav {
     mask-image: linear-gradient(
       90deg,
       #000,
-      #000 calc(100% - 1.25rem),
+      #000 calc(100% - var(--edge)),
       transparent
     );
   }
   &[data-edge="end"] {
-    mask-image: linear-gradient(90deg, transparent, #000 1.25rem, #000);
+    mask-image: linear-gradient(90deg, transparent, #000 var(--edge), #000);
   }
   button {
     flex: 0 0 auto;
     color: var(--ink);
-    background: var(--glass);
+    background: var(--chip);
     border: 2px solid var(--glass-border);
     border-radius: 16px;
     text-transform: capitalize;
     padding: 0.5rem 0.9rem;
-    backdrop-filter: blur(var(--blur));
     transition:
       background 0.2s,
       border-color 0.2s,
-      color 0.2s,
-      box-shadow 0.2s;
+      color 0.2s;
   }
   button:hover,
   button:focus-visible {
+    color: white;
+    background: var(--accent);
     border-color: var(--accent);
-    box-shadow: 0 1px 16px var(--accent);
     outline: none;
   }
   .active {
@@ -236,7 +242,6 @@ nav {
     font-weight: bold;
     background: var(--accent);
     border-color: var(--accent);
-    box-shadow: 2px 3px 18px var(--accent);
   }
 }
 .results {
@@ -306,14 +311,13 @@ nav {
   -webkit-user-drag: none;
   transition:
     transform 0.2s,
-    box-shadow 0.2s,
     border-color 0.2s,
     background 0.2s;
   &:hover,
   &:focus-within {
     transform: translateY(-4px);
     border-color: color-mix(in oklab, var(--accent) 55%, var(--glass-border));
-    box-shadow: 0 18px 40px var(--glow);
+    background: color-mix(in oklab, var(--accent) 10%, var(--glass));
     .host {
       font-size: 1rem;
       opacity: 1;
@@ -345,7 +349,6 @@ nav {
     box-shadow: 0 6px 18px color-mix(in oklab, black 14%, transparent);
     transition:
       background 0.2s,
-      box-shadow 0.2s,
       transform 0.15s;
     svg {
       display: block;
@@ -354,7 +357,6 @@ nav {
     &:hover,
     &:focus-visible {
       background: var(--accent);
-      box-shadow: 0 8px 22px var(--glow);
       outline: none;
       transform: scale(1.12);
       svg {
@@ -364,7 +366,6 @@ nav {
     &[aria-pressed="true"] {
       color: black;
       background: var(--accent);
-      box-shadow: 0 8px 22px var(--glow);
     }
   }
   .preview {

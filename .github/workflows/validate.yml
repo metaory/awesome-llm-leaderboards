@@ -14,6 +14,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+      - name: Validate collection
+        run: node scripts/validate.js
       - name: Reject duplicate ids
         env:
           GH_TOKEN: ${{ github.token }}

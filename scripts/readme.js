@@ -13,12 +13,12 @@ if (start < 0 || stop < 0) throw new Error('README markers missing')
 
 const host = url => new URL(url).hostname.replace(/^www\./, '')
 const byId = Object.fromEntries(sources.map(item => [item.id, item]))
+const label = item => item.name || (byId[item.id] || {}).name || host(item.url)
 const lines = [...items]
-  .sort((a, b) => host(a.url).localeCompare(host(b.url)))
+  .sort((a, b) => label(a).localeCompare(label(b)))
   .map(item => {
-    const hit = byId[item.id] || {}
-    const name = item.name || hit.name || host(item.url)
-    const description = item.description || hit.description || ''
+    const name = label(item)
+    const description = item.description || (byId[item.id] || {}).description || ''
     return `- [${name}](${item.url})${description ? ` - ${description}` : ''}`
   })
 const block = `${begin}\n\n## Sources\n\n${lines.join('\n')}\n\n${end}`

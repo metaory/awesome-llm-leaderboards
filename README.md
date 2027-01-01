@@ -84,7 +84,7 @@ CI on schedule, on push: refresh metadata, screenshots; regenerate README Source
 - [ModelBenchmark](https://modelbenchmark.io/) - Independent ranking of 202 AI models from 16 public benchmarks, plus prices, context windows, and release dates for 2,406 models.
 - [modelgrep](https://modelgrep.com/) - Find the best AI model for your use case: 300+ LLMs ranked by benchmarks, live speed, latency and price. Filter by cost, licence, context or capability - updated hourly.
 - [Models Rank](https://modelsrank.org/en/) - Minimal AI model leaderboard that answers three questions: which model is smartest, fastest and cheapest. Aggregates public third-party benchmarks (Artificial Analysis, Arena), updated weekly. Open source.
-- [OpenCode Data](https://opencode.ai/data/) - As of January 1, 2027, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 269T tokens, followed by Muse Ember 1.1 (16T) and Hy4.1 flash (15T).
+- [OpenCode Data](https://opencode.ai/data/) - As of January 1, 2027, DeepSeek V4.1 Flash led OpenCode usage over the past 7 days with 278T tokens, followed by Muse Ember 1.1 (16T) and Hy4.1 flash (16T).
 - [OpenRouter](https://openrouter.ai/models) - Compare 800+ LLMs from OpenAI, Anthropic, Google, Meta and more - pricing, context length, and benchmarks side by side, all through one API.
 - [Pelican Benchmark](https://pelicanbenchmark.com/comparisons) - Community gallery comparing how different language models draw a pelican riding a bicycle, with static SVG and animated HTML outputs, prompts, and settings. Side-by-side examples; no scores or rankings.
 - [Best at What](https://pinpoint-ai-47c.pages.dev/compare/) - 37 current AI models: pull your budget and the amount of work and see which gives the best result for the money.

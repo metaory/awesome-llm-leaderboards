@@ -93,6 +93,13 @@
     "tags": ["comparison", "pricing"]
   },
   {
+    "id": "droprouter",
+    "name": "DropRouter LLM API Cost Calculator",
+    "url": "https://droprouter.com/llm-cost-calculator",
+    "tags": ["calculator", "comparison", "pricing"],
+    "description": "Compare what the same input and output token workload would cost across text models at current DropRouter rates. Assumes uncached requests."
+  },
+  {
     "id": "emproit",
     "url": "https://emproit.com/tools/llm-cost-calculator/",
     "tags": ["pricing", "calculator", "comparison"]
